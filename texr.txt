@@ -32,5 +32,25 @@ git diff 変更した内容がわかる
 git add ファイル名.txtまで
 
 まちがえてあどした！取り消す方法
-git reset hEAD ファイル名
+git reset HEAD ファイル名
 ↑緑から赤にかわる
+
+-m ←メッセージ残しますよー
+
+git commit間違えた！
+
+git commit --amend
+
+
+めっちゃ青文字の画面
+小文字のiで変更できるモード
+↑のときのセーブ
+半角のコロンからのwqで終わる
+:wq
+
+エスケープで書き込みできなくなる
+
+git add .で全部addされる
+
+git reset --soft HEAD^
+直前のコミットをなかったことにする
