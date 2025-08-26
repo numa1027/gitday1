@@ -1,6 +1,7 @@
-git専科１日目
+git専科１日目(day1)
 ２コマ目の内容
 少し内容を変更します
+
 
 git status 変更した部分がわかる
 赤字　監視対象になっていない
@@ -25,3 +26,11 @@ git commit -m "1コマ目の内容を追加"
 逐一git statusで緑の文字を消す
 
 git log
+
+git diff 変更した内容がわかる
+
+git add ファイル名.txtまで
+
+まちがえてあどした！取り消す方法
+git reset hEAD ファイル名
+↑緑から赤にかわる
