@@ -1,0 +1,24 @@
+git専科１日目
+git status 変更した部分がわかる
+赤字　監視対象になっていない
+git add ファイル名　
+　　　　　↑赤字のやつ
+↑なんも起きない
+もっかいgit status
+↑緑色になる
+
+git commit -m "最初のコミット"
+
+git status さっきの緑色のやつが消える
+
+git log "最初のコミット"がでてくる
+
+git add text1.txt
+↑緑になる
+
+緑の状態になったら
+git commit -m "1コマ目の内容を追加"
+
+逐一git statusで緑の文字を消す
+
+git log
